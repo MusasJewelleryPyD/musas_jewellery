@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Musas Jewellery</title>
+<style>
+  body {
+    margin: 0;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .logo {
+    width: 120px;
+    height: 120px;
+    animation: girar 5s linear infinite, brillo 2s ease-in-out infinite alternate;
+  }
+  @keyframes girar {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes brillo {
+    from { filter: drop-shadow(0 0 5px #ff66cc); }
+    to { filter: drop-shadow(0 0 20px #ff99e6); }
+  }
+</style>
+</head>
+<body>
+  <a href="https://MusasJewelleryPyD.github.io/musas-jewellery/" target="_blank">
+    <img src="icon.png" class="logo" alt="Musas Jewellery">
+  </a>
+</body>
+</html>

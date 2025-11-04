@@ -1,0 +1,21 @@
+
+{
+  "manifest_version": 3,
+  "name": "Musas Jewellery",
+  "version": "1.0",
+  "description": "Explora la elegancia de Musas Jewellery: joyas finas, brillo y estilo al alcance de un clic.",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_icon": "icon.png",
+    "default_title": "Abrir Musas Jewellery",
+    "default_popup": "popup.html"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://MusasJewelleryPyD.github.io/musas-jewellery/*"
+  ]
+}
